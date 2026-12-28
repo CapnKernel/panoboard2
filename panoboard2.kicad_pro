@@ -862,5 +862,8 @@
       "Root"
     ]
   ],
-  "text_variables": {}
+  "text_variables": {
+    "REV": "1.0k",
+    "REV_DATE": "28-Dec-26"
+  }
 }

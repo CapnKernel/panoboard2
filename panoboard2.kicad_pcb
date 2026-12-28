@@ -9,8 +9,8 @@
 	(paper "A4")
 	(title_block
 		(title "Panoboard2")
-		(date "2024-07-10")
-		(rev "1.0c")
+		(date "${REV_DATE}")
+		(rev "${REV}")
 	)
 	(layers
 		(0 "F.Cu" signal)
@@ -73284,7 +73284,7 @@
 			(justify left bottom)
 		)
 	)
-	(gr_text "v1.0j 21-Jan-26"
+	(gr_text "v${REV} ${REV_DATE}"
 		(at 121.175 79.825 0)
 		(layer "F.SilkS")
 		(uuid "a4075dec-9046-46db-ad50-4896555f8481")

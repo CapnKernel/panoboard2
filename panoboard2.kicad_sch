@@ -6,8 +6,8 @@
 	(paper "A4")
 	(title_block
 		(title "Panoboard2")
-		(date "2024-07-10")
-		(rev "1.0c")
+		(date "${REV_DATE}")
+		(rev "${REV}")
 	)
 	(lib_symbols
 		(symbol "Connector:Conn_01x01_Socket"
