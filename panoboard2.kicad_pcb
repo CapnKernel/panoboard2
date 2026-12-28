@@ -45838,6 +45838,19 @@
 				)
 			)
 		)
+		(property "LCSC" "C160404"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "065b8578-c6d8-4c70-8f13-89bbfc013d1a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "Connector*:*_1x??-1MP*")
 		(path "/a652aa59-6558-4fba-84dc-cdb2082ec106")
 		(sheetname "/")
