@@ -2,7 +2,7 @@
 
 In KiCad:
 
- - Mave board edges on `Edge.Cuts`, and slots on `User.Drawings`.
+ - Have board edges on `Edge.Cuts`, and slots on `User.Drawings`.
  - Modify these layers as desired.
  - Align top corner board to some well-defined point, such as (50, 30).
  - Set origin (`S`) to this point.
