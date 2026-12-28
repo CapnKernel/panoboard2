@@ -4052,7 +4052,7 @@
 					(hide yes)
 				)
 			)
-			(property "Description" "Monostable Relay SPDT, EN50005"
+			(property "Description" "Relay SPDT, monostable, EN50005"
 				(at 0 0 0)
 				(effects
 					(font
@@ -22520,7 +22520,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://tools.molex.com/pdm_docs/sd/533750810_sd.pdf"
+		(property "Datasheet" "https://www.molex.com/en-us/products/part-detail/533750810?display=pdf"
 			(at 135.89 71.12 0)
 			(effects
 				(font
@@ -22529,7 +22529,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Molex 53375-0810, 8 way, 2.50 mm pitch"
 			(at 135.89 71.12 0)
 			(effects
 				(font
@@ -23143,7 +23143,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Monostable Relay SPDT, EN50005"
+		(property "Description" "Relay SPDT, monostable, EN50005"
 			(at 54.61 134.62 0)
 			(effects
 				(font
